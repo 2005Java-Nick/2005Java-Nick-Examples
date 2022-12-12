@@ -47,3 +47,5 @@ hs_err_pid*
 Week2/JDBCExample/src/main/resources/database.properties
 
 #This is how you add to your gitignore file
+config.bat
+node_modules
